@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Audio kitoblar: tinglash va yuklab olish mumkin</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; }
+        header { background-color: #1a1a1a; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        .container { padding: 30px; }
+        .audio-book {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .audio-book h3 {
+            margin-top: 0;
+        }
+        .audio-book audio {
+            width: 100%;
+            margin-top: 10px;
+        }
+        .download-link {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            background-color: #1a1a1a;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+        .download-link:hover {
+            background-color: #333;
+        }
+        footer { background-color: #1a1a1a; color: white; text-align: center; padding: 10px; position: fixed; bottom: 0; width: 100%; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Online Kutubxona</h1>
+        <nav>
+            <a href="index.html">Bosh sahifa</a>
+            <a href="books.html">Kitoblar</a>
+            <a href="genres.html">Janrlar</a>
+            <a href="authors.html">Mualliflar</a>
+            <a href="search.html">Qidiruv</a>
+            <a href="audio.html">Audio</a>
+            <a href="contact.html">Bog'lanish</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h2>Audio kitoblar</h2>
+        <p>Quyidagi audio kitoblarni tinglashingiz yoki yuklab olishingiz mumkin:</p>
+
+        <div class="audio-book">
+            <h3>“O‘tkan kunlar” — Abdulla Qodiriy</h3>
+            <audio controls>
+                <source src="audio/otkan_kunlar.mp3" type="audio/mpeg">
+                Sizning brauzeringiz audio oynatishni qo'llab-quvvatlamaydi.
+            </audio>
+            <a class="download-link" href="audio/otkan_kunlar.mp3" download>Yuklab olish</a>
+        </div>
+
+        <div class="audio-book">
+            <h3>“Chol va dengiz” — Ernest Xeminguey</h3>
+            <audio controls>
+                <source src="audio/chol_va_dengiz.mp3" type="audio/mpeg">
+                Sizning brauzeringiz audio oynatishni qo'llab-quvvatlamaydi.
+            </audio>
+            <a class="download-link" href="audio/chol_va_dengiz.mp3" download>Yuklab olish</a>
+        </div>
+
+        <!-- Yana audio kitoblar shu tarzda qo‘shilishi mumkin -->
+    </div>
+    <footer>
+        &copy; 2025 Online Kutubxona
+    </footer>
+</body>
+</html>
+

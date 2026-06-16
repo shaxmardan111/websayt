@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Kutubxona | Kitob qidirish</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; }
+
+        /* Header dizayni */
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 15px 30px;
+            text-align: center;
+        }
+
+        header h1 { margin: 0; }
+
+        nav {
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            background-color: #575757;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        /* Qidiruv bo'limi */
+        .container {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .container h2 { font-size: 24px; margin-bottom: 15px; }
+        .container p { font-size: 18px; }
+
+        .search-section {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .search-section input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .search-section button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .search-section button:hover {
+            background-color: #45a049;
+        }
+
+        #searchResults ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        #searchResults li {
+            padding: 8px;
+            background-color: #f4f4f4;
+            margin: 5px 0;
+            border-radius: 4px;
+        }
+
+        /* Footer dizayni */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Mobil moslashuv */
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .search-section {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Online Kutubxona</h1>
+        <nav>
+            <a href="index.html">Bosh sahifa</a>
+            <a href="books.html">Kitoblar</a>
+            <a href="genres.html">Janrlar</a>
+            <a href="authors.html">Mualliflar</a>
+            <a href="search.html">Qidiruv</a>
+            <a href="audio.html">Audio</a>
+            <a href="contact.html">Bog'lanish</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Bu sahifada kitob nomi yoki muallif bo'yicha qidiruv amalga oshiriladi.</h2>
+        <p>Kitob nomini yoki muallifni yozib, kerakli natijalarni qidirishingiz mumkin.</p>
+        
+        <div class="search-section">
+            <h3>Kitob nomi bo‘yicha qidiruv</h3>
+            <input type="text" placeholder="Kitob nomini kiriting" id="bookSearch">
+            <button onclick="searchBook()">Qidirish</button>
+            <div id="searchResults"></div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Online Kutubxona
+    </footer>
+
+    <script>
+        function searchBook() {
+            const input = document.getElementById('bookSearch').value.toLowerCase();
+            const results = document.getElementById('searchResults');
+            const books = ['alkimyogar', '1984', 'ulysses', 'don quixote'];
+            const found = books.filter(book => book.toLowerCase().includes(input));
+            results.innerHTML = found.length ? '<ul>' + found.map(b => `<li>${b}</li>`).join('') + '</ul>' : 'Topilmadi';
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Kitoblar ro'yxati</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; }
+        header { background-color: #1a1a1a; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        .container { padding: 30px; }
+        .book-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .book-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .book-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .book-card h3 {
+            margin: 0 0 10px;
+        }
+        .book-card p {
+            margin: 5px 0;
+        }
+        .book-card a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #1a73e8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer { background-color: #1a1a1a; color: white; text-align: center; padding: 10px; position: fixed; bottom: 0; width: 100%; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Online Kutubxona</h1>
+        <nav>
+            <a href="index.html">Bosh sahifa</a>
+            <a href="books.html">Kitoblar</a>
+            <a href="genres.html">Janrlar</a>
+            <a href="authors.html">Mualliflar</a>
+            <a href="search.html">Qidiruv</a>
+            <a href="audio.html">Audio</a>
+            <a href="contact.html">Bog'lanish</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h2>Kitoblar ro'yxati</h2>
+        <div class="book-list">
+            <div class="book-card">
+                <img src="https://avatars.mds.yandex.net/i?id=0358cf14236b73a1be53b8d3ff3dce0d08181493-7736363-images-thumbs&n=13" alt="O‘tkan kunlar">
+                <h3>“O‘tkan kunlar”</h3>
+                <p><strong>Muallif:</strong> Abdulla Qodiriy</p>
+                <p><strong>Janr:</strong> Tarixiy roman</p>
+                <p>O‘zbek adabiyotining durdonasi hisoblangan ushbu roman XIX asr oxiri voqealarini hikoya qiladi.</p>
+                <a href="books/otkan_kunlar.pdf" target="_blank">Kitobni o‘qish</a>
+            </div>
+            <div class="book-card">
+                <img src="https://cdn.asaxiy.uz/asaxiy-content/product/items/desktop/13384ffc9d8bdb21c53c6f72d46f78662022072919381372898QAFbUadDKE.jpg.webp" alt="Mehrobdan chayon">
+                <h3>“Mehrobdan chayon”</h3>
+                <p><strong>Muallif:</strong> Pirimqul Qodirov</p>
+                <p><strong>Janr:</strong> Roman</p>
+                <p>Yoshlarning vatanparvarlik va ma’rifatga intilishini tasvirlovchi asar.</p>
+                <a href="books/mehrobdan_chayon.pdf" target="_blank">Kitobni o‘qish</a>
+            </div>
+        <div class="book-card">
+    <img src="https://avatars.mds.yandex.net/i?id=c753a8546c1932f59ee20852e50b6c046d06a4d9-8496879-images-thumbs&n=13" alt="Sherlock Holmes">
+    <h3>“Sherlock Holmes sarguzashtlari”</h3>
+    <p><strong>Muallif:</strong> Arthur Conan Doyle</p>
+    <p><strong>Janr:</strong> Detektiv</p>
+    <p>Buyuk britaniyalik yozuvchi tomonidan yaratilgan, eng taniqli detektiv obrazlardan biri bo‘lgan Sherlock Holmes va uning do‘sti Dr. Watsonning sarguzashtlari.</p>
+    <a href="books/sherlock_holmes.pdf" target="_blank">Kitobni o‘qish</a>
+</div>
+
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 Online Kutubxona
+    </footer>
+</body>
+</html>
+
+
